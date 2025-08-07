@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+}
+
+.sidenav {
+    height: 100%;
+    width: 200px;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: lightblue;
+    overflow-x: hidden;
+}
+
+.sidenav a {
+    padding: 1rem;
+    text-decoration: none;
+    display: block;
+    color: black;
+}
+
+.sidenav a:hover {
+    background-color: brown;
+    text-decoration: underline;
+    color: white;
+}
+
+.content {
+    margin-left: 200px;
+    padding: 0 20px;
+}
+
+.footer {
+    position: fixed;
+    margin-left: 200px;
+    bottom: 0;
+    background-color: orange;
+    width: 100%;
+    padding: 20px;
+}
